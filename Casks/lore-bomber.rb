@@ -1,6 +1,6 @@
 cask "lore-bomber" do
-  version "0.19.1"
-  sha256 "abf91e85dd82a5037cdebcc4cc507bd8ab51ac0a5e92b298313178eece7edac8"
+  version "0.20.0"
+  sha256 "ffbd622c03c6bd4dd80a448bad924c0ca4f9940c5e933cfa83efa0d28914da7a"
 
   on_arm do
     depends_on macos: :ventura
